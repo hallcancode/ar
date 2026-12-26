@@ -1,0 +1,5 @@
+# Outputs, inputs, and other working directories.
+/data/
+
+# Files created and managed by R.
+.Rhistory
