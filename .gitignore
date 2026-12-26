@@ -1,5 +1,5 @@
 # Outputs, inputs, and other working directories.
-/data/
+/datasets/
 
 # Files created and managed by R.
 .Rhistory
